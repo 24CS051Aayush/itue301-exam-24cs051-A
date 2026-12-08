@@ -1,0 +1,13 @@
+name: Local
+values:
+  - key: email
+    value: '24cs051@charusat.edu.in'
+    enabled: true
+  - key: password
+    value: ''
+    type: secret
+    enabled: true
+  - key: token
+    value: ''
+    type: secret
+    enabled: true

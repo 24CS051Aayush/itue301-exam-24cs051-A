@@ -18,3 +18,7 @@ build/
 *.log
 .DS_Store
 Thumbs.db
+
+# Exam report drafts / PDFs (submitted via Google Form, not GitHub)
+*.docx
+*.pdf

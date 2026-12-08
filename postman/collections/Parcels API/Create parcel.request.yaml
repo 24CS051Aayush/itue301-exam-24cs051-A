@@ -1,0 +1,9 @@
+$kind: http-request
+name: Create parcel
+method: POST
+url: 'http://localhost:5000/api/v1/parcels'
+order: 2000
+auth:
+  type: bearer
+  credentials:
+    token: '{{token}}'
